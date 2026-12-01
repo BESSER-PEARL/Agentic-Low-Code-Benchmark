@@ -1,0 +1,5 @@
+- Encryption
+- Usability
+- Accessibility
+
+This case reuses the class diagram from the second case, which combines both behavior and constraints.
