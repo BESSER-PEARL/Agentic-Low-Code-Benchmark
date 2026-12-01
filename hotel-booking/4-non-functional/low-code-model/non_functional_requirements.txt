@@ -2,4 +2,4 @@
 - Language
 - Appealing interface
 
-This case reuses the class diagram from the third case, which combines both behavior and constraints.
+This case reuses the class diagram from the second case, which combines both behavior and constraints.
